@@ -1,0 +1,6 @@
+id,transaksi_id,jenis,deskripsi,status,solusi,kompensasi_tunai,potongan_biaya_laundry
+"KMP001","TR001","Barang Hilang","Baju warna merah hilang","Diproses","","0","0"
+"KMP002","TR002","Barang Hilang","Baju putih","Selesai","Barang ditemukan dan dikembalikan. Barang ditemukan","0","0"
+"KMP003","TR005","Barang Hilang","jas 1,5 juta","Selesai","Barang tidak ditemukan; potongan laundry 35% diberikan. Barang hilang","0","44625"
+"KMP004","TR002","Barang Tertukar","Baju hitam tertukar","Selesai","Barang tertukar dikembalikan kepada pemiliknya. barang tertukar telah di kembalikan ke pemilik aslinya","0","0"
+"KMP005","TR001","Barang Rusak","ucak","Diproses","","0","0"

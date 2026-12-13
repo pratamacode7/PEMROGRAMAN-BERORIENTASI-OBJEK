@@ -1,0 +1,26 @@
+========================================
+             LAUNDRY
+========================================
+Nomor struk     : TR005
+ID transaksi    : TR005
+Tanggal         : 2026-12-11 16:49
+Nama pelanggan  : Doni
+No. HP          : 12345
+Layanan         : Express
+Berat           : 10.00 kg
+Harga per kg    : Rp 15000
+Status member   : Member
+Diskon member   : Rp 22500
+Kompensasi telat: Rp 0
+Total tagihan   : Rp 127500
+Metode bayar    : Tunai
+Waktu bayar     : Awal
+Pembayaran      : Rp 130000
+Kembalian       : Rp 2500
+Status bayar    : LUNAS
+Status laundry  : Diproses
+----------------------------------------
+Estimasi selesai: 2026-12-12 16:49
+Simpan struk ini. Struk asli wajib
+ditunjukkan saat pengambilan laundry.
+========================================

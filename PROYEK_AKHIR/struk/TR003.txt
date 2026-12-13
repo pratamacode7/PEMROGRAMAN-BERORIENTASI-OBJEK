@@ -1,0 +1,25 @@
+========================================
+             LAUNDRY
+========================================
+Nomor struk     : TR003
+ID transaksi    : TR003
+Tanggal         : 2026-12-11 16:45
+Nama pelanggan  : Doni
+No. HP          : 12345
+Layanan         : Cuci Kering
+Berat           : 3.00 kg
+Harga per kg    : Rp 7000
+Status member   : Bukan member
+Diskon member   : Rp 0
+Kompensasi telat: Rp 0
+Total tagihan   : Rp 21000
+Metode bayar    : Belum dipilih
+Waktu bayar     : Akhir
+Pembayaran      : Belum dibayar
+Status bayar    : BELUM LUNAS
+Status laundry  : Selesai
+----------------------------------------
+Estimasi selesai: 2026-12-14 16:45
+Simpan struk ini. Struk asli wajib
+ditunjukkan saat pengambilan laundry.
+========================================

@@ -1,0 +1,26 @@
+========================================
+             LAUNDRY
+========================================
+Nomor struk     : TR002
+ID transaksi    : TR002
+Tanggal         : 2026-12-11 16:39
+Nama pelanggan  : Doni
+No. HP          : 12345
+Layanan         : Express
+Berat           : 5.00 kg
+Harga per kg    : Rp 15000
+Status member   : Bukan member
+Diskon member   : Rp 0
+Kompensasi telat: Rp 0
+Total tagihan   : Rp 75000
+Metode bayar    : QRIS
+Waktu bayar     : Awal
+Pembayaran      : Rp 75000
+Kembalian       : Tidak ada (pembayaran non-tunai)
+Status bayar    : LUNAS
+Status laundry  : Selesai
+----------------------------------------
+Estimasi selesai: 2026-12-12 16:39
+Simpan struk ini. Struk asli wajib
+ditunjukkan saat pengambilan laundry.
+========================================

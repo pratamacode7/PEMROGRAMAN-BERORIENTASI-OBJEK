@@ -1,0 +1,6 @@
+id,transaksi_id,total_tagihan,jumlah_bayar,kembalian,metode,waktu_bayar,lunas
+"PAY001","TR001","30000","50000","20000","Tunai","Awal","1"
+"PAY002","TR002","75000","75000","0","QRIS","Awal","1"
+"PAY003","TR003","21000","50000","29000","Tunai","Akhir","1"
+"PAY004","TR004","14000","15000","1000","Tunai","Awal","1"
+"PAY005","TR005","127500","130000","2500","Tunai","Awal","1"

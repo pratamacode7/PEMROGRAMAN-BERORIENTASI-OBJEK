@@ -1,0 +1,26 @@
+========================================
+             LAUNDRY
+========================================
+Nomor struk     : TR001
+ID transaksi    : TR001
+Tanggal         : 2026-12-11 16:10
+Nama pelanggan  : Patrik
+No. HP          : 08777
+Layanan         : Cuci Setrika
+Berat           : 3.00 kg
+Harga per kg    : Rp 10000
+Status member   : Bukan member
+Diskon member   : Rp 0
+Kompensasi telat: Rp 0
+Total tagihan   : Rp 30000
+Metode bayar    : Tunai
+Waktu bayar     : Awal
+Pembayaran      : Rp 50000
+Kembalian       : Rp 20000
+Status bayar    : LUNAS
+Status laundry  : Selesai
+----------------------------------------
+Estimasi selesai: 2026-12-14 16:10
+Simpan struk ini. Struk asli wajib
+ditunjukkan saat pengambilan laundry.
+========================================

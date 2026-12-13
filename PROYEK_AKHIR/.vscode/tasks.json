@@ -1,0 +1,18 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "Build & Run Laundry",
+            "command": "g++ -fdiagnostics-color=always -std=c++17 -g -fno-use-linker-plugin *.cpp -o laundry.exe; if ($?) { .\\laundry.exe }",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": ["$gcc"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
